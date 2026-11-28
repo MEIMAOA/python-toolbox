@@ -1,0 +1,28 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- 打包产物 ----
+build/
+dist/
+*.spec
+
+# ---- 各工具运行时生成的本地配置 ----
+settings.json
+launcher_settings.json
+barcode_settings.json
+converter_settings.json
+
+# ---- Minecraft 地图画输出目录 ----
+output/
+
+# ---- IDE ----
+.vscode/
+.idea/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db

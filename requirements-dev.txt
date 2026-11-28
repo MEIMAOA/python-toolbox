@@ -1,0 +1,8 @@
+-r requirements.txt
+
+# 打包
+pyinstaller>=6.0
+
+# Windows 可选：Win11 Mica 特效 / 文件管理
+pywin32>=306
+win32mica>=0.0.4

@@ -1,0 +1,8 @@
+customtkinter>=5.2.0
+Pillow>=10.0.0
+pillow-avif-plugin>=1.4.0
+qrcode>=7.4
+python-barcode>=0.15.1
+pyzbar>=0.1.9
+ttkbootstrap>=1.10.1
+numpy>=1.24.0
